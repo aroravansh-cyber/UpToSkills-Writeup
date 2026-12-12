@@ -1,10 +1,6 @@
 # Task 2: Web Application Security – 5 Labs
 
 **Internship:** UptoSkills Cybersecurity Internship 2026  
-**Date:** 01-12-2026 to 04-12-2026  
-**Platform:** PortSwigger Web Security Academy  
-**OS:** Kali Linux 2025.1  
-**Tool:** Burp Suite Community Edition
 
 ## 1. AIM
 To understand and identify common web application vulnerabilities through five practical labs.
