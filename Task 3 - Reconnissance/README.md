@@ -1,9 +1,6 @@
 # Task 3: Reconnaissance
 
 **Internship:** UptoSkills Cybersecurity Internship 2026  
-**Date:** 07-12-2026 to 11-12-2026  
-**Target:** UptoSkills Website  
-**OS:** Kali Linux 2025.1
 
 ## 1. AIM
 To perform passive reconnaissance and gather publicly available information about the target website, its domain, subdomains, technologies and security configuration.
